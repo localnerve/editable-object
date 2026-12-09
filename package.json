@@ -1,6 +1,6 @@
 {
   "name": "@localnerve/editable-object",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "description": "A vanillajs editable-object web component for visual object display and editing",
   "main": "dist/index.js",
   "browser": "dist/editable-object.js",
@@ -25,25 +25,25 @@
     "test:server:bg": "npm run test:server &"
   },
   "devDependencies": {
-    "@axe-core/cli": "^4.14.0",
+    "@axe-core/cli": "^4.14.1",
     "@eslint/js": "^10.0.1",
-    "@localnerve/web-component-build": "^4.1.3",
-    "@playwright/test": "^1.65.1",
+    "@localnerve/web-component-build": "^4.1.5",
+    "@playwright/test": "^1.65.2",
     "babel-loader": "10.1.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-playwright": "^2.12.2",
     "express": "^5.3.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "modern-normalize": "^3.0.1",
-    "stylelint": "^18.0.0",
-    "stylelint-config-standard": "^41.0.0",
+    "stylelint": "^18.2.0",
+    "stylelint-config-standard": "^41.1.0",
     "stylelint-no-unsupported-browser-features": "^8.1.2",
     "terser-webpack-plugin": "^5.6.1",
-    "webpack-cli": "7.3.1"
+    "webpack-cli": "7.3.3"
   },
   "overrides": {
     "multimatch": "^8.0.0",
-    "minimatch": "^11.0.9",
+    "minimatch": "^11.0.12",
     "basic-ftp": "^6.2.6"
   },
   "files": [
